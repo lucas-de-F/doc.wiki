@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "fffad9bc4e4aa75a",
+        "id": "49ef0ccb921c1075",
         "type": "tabs",
         "children": [
           {
-            "id": "8dd1df5618d83fd5",
+            "id": "fb236af6fb08f79e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computação paralela e Distribuída/Multiprocessadores.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Multiprocessadores"
-            }
-          },
-          {
-            "id": "cfe8529aa92de38d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Computação paralela e Distribuída/Multi-Computadores.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Multi-Computadores"
+              "title": "Home"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -155,13 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computação paralela e Distribuída/Multi-Computadores.md",
+                "file": "Home.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Multi-Computadores"
+              "title": "Outline of Home"
             }
           }
         ],
@@ -181,28 +166,31 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "cfe8529aa92de38d",
+  "active": "c794ffa921256889",
   "lastOpenFiles": [
-    "CustoOperacionalEfetivo.md",
-    "output.md",
-    "Computação paralela e Distribuída/Multi-Computadores.md",
-    "Computação paralela e Distribuída/Computação Distribuída.md",
-    "Modelos/Aprofundamento de Estudo.md",
-    "Computação paralela e Distribuída/Multiprocessadores.md",
-    "Modelos/Tópicos de Estudo.md",
     "Computação paralela e Distribuída/Computação Paralela.md",
-    "Computação paralela e Distribuída/Taxonomia de Flynn.md",
-    "Repositórios.md",
-    "Estudos.md",
+    "Home.md",
     "World Wide Web/WWW.md",
+    "output.md",
     "World Wide Web/Redes.md",
-    "World Wide Web/Protocolos de Comunicação.md",
     "World Wide Web/Arquitetura Aplicações Web.md",
+    "World Wide Web/Protocolos de Comunicação.md",
+    "Computação paralela e Distribuída/Computação Distribuída.md",
+    "Untitled",
+    "Computação paralela e Distribuída/Multiprocessadores.md",
+    "Computação paralela e Distribuída/SpeedUp.md",
+    "Computação paralela e Distribuída/Taxonomia de Flynn.md",
+    "Computação paralela e Distribuída/Multi-Computadores.md",
+    "Titulo.md",
+    "Computação paralela e Distribuída/Pdfs/fundamentos.pdf",
+    "CustoOperacionalEfetivo.md",
+    "Modelos/Aprofundamento de Estudo.md",
+    "Modelos/Tópicos de Estudo.md",
+    "Repositórios.md",
     "Design Patterns/Comportamentais/Padrões Comportamentais.md",
     "Design Patterns/Criação/Padrões de Criação.md",
     "Design Patterns/Estruturais/Padrões Estruturais.md",
     "Design Patterns/Design Patterns.md",
-    "Computação paralela e Distribuída/SpeedUp.md",
     "Arquitetura de Software/Tipos de Arquitetura/MVVM.md",
     "Arquitetura de Software/Tipos de Arquitetura/MVP.md",
     "Arquitetura de Software/Arquitetura de Software.md",
@@ -221,14 +209,10 @@
     "Computação paralela e Distribuída/images/Pasted image 20250305210535.png",
     "Computação paralela e Distribuída/images/Arquiteturas de computadores",
     "Computação paralela e Distribuída/images/Multiprocessadores",
-    "ALUs.md",
-    "Computação paralela e Distribuída/Pdfs/fundamentos.pdf",
-    "Computação paralela e Distribuída/Paralelismo.md",
     "Computação paralela e Distribuída/Pdfs",
     "Computação paralela e Distribuída/Pdfs/Stallings - Arquitetura e Organização de Computadores - 10a.pdf",
     "Computação paralela e Distribuída/images",
     "Computação paralela e Distribuída",
-    "World Wide Web",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
